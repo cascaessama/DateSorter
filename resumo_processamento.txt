@@ -1,0 +1,6 @@
+Total de arquivos encontrados no 'input': 16
+Total de arquivos processados com sucesso: 16
+Total de arquivos não processados: 0
+
+Arquivos não processados:
+Nenhum arquivo não processado.
